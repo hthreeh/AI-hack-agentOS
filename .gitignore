@@ -1,0 +1,22 @@
+# Environments
+agent_os/venv/
+agent_os/env/
+agent_os/.env
+
+# __pycache__ and python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# Local checkpoints/databases
+*.sqlite
+*.db
+
+# Logs
+logs/
+*.log
